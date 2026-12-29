@@ -3040,7 +3040,7 @@ const PosMaxikiosco = () => {
         <div className="max-w-7xl mx-auto">
           {/* Nav MOBILE: grid 5 columnas, sin scroll */}
           <div className="block sm:hidden">
-            <div className="grid grid-cols-4 gap-1">
+            <div className="grid grid-cols-3 min-[360px]:grid-cols-4 gap-1">
               <NavButton page="productos" icon={Package} label="Productos" />
               <NavButton page="estadisticas" icon={TrendingUp} label="Estadísticas" />
               <NavButton page="stock" icon={Box} label="Stock" />
@@ -3334,12 +3334,12 @@ const PosMaxikiosco = () => {
         {currentPage === 'productos' && (
           <div>
             <div className="mb-4 sm:mb-6">
-              <div className="flex items-center justify-between">
-                <h2 className="text-3xl font-bold text-gray-800">Productos</h2>
+              <div className="flex items-center justify-between gap-2">
+                <h2 className="text-2xl sm:text-3xl font-bold text-gray-800">Productos</h2>
                 <button
                   type="button"
                   onClick={() => setShowCartPanel(true)}
-                  className="flex md:hidden items-center gap-2 px-3 py-2 bg-white border border-gray-300 rounded-lg hover:bg-gray-100"
+                  className="flex md:hidden items-center gap-1.5 px-2 py-2 bg-white border border-gray-300 rounded-lg hover:bg-gray-100"
                   title="Abrir carrito"
                 >
                   <ShoppingCart size={18} className="text-gray-700" />
